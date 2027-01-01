@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PharmaTrace runtime files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+*.db
+*.db-*
+*.sqlite*
+uploads/
+*.log
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+build/
+dist/
+*.egg-info/
