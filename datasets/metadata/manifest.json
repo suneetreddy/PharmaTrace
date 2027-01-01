@@ -1,0 +1,11 @@
+{
+  "dataset": "PharmaTrace fictional demonstration",
+  "version": "0.1.0",
+  "random_seed": 42,
+  "manufacturers": 10,
+  "medicines": 30,
+  "batches": 100,
+  "verification_scenarios": 200,
+  "packaging_images": 60,
+  "intended_use": "Research and educational demonstration only"
+}
